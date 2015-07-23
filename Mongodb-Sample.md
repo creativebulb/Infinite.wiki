@@ -32,6 +32,7 @@ var findDocuments = function(db, callback) {
 ```
 
 ## mongodb 데이터베이스 입력
+```javascript
 var insertDocuments = function(db, callback) {
   // Get the documents collection
   var collection = db.collection('documents');
@@ -61,5 +62,5 @@ MongoClient.connect(url, function(err, db) {
     db.close();
   });
 });
-
+```
 
